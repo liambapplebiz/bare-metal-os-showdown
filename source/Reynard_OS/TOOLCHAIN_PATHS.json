@@ -1,0 +1,5 @@
+{
+  "clang": "clang.exe",
+  "lld": "ld.lld.exe",
+  "nasm": "nasm.exe"
+}

@@ -1,0 +1,9 @@
+# Run me from the Terminal:  run tour.txt
+echo Who is on the processor?
+ps
+echo What is on the bus?
+lspci
+echo A little arithmetic
+calc sqrt(2)^2 + sin(pi/2)
+play d4 f#4 a4 d5
+fable

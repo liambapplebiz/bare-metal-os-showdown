@@ -1,0 +1,7 @@
+title Fox Trot
+tempo 132
+chip  a4:2 c5:2 e5:2 c5:2 d5:3 c5:1 a4:4 | g4:2 a4:2 c5:2 a4:2 e5:6 r:2 | f5:3 e5:1 d5:2 c5:2 d5:2 e5:2 a4:4 | g4:2 a4:2 b4:2 d5:2 c5:4 a4:4
+chip  a4:2 c5:2 e5:2 g5:2 a5:3 g5:1 e5:4 | d5:2 e5:2 g5:2 e5:2 c5:6 r:2 | f5:2 f5:2 e5:2 d5:2 e5:2 d5:2 c5:4 | b4:2 c5:2 d5:2 g#4:2 a4:6 r:2
+bass  a2:2 r:2 e2:2 r:2 a2:2 r:2 e2:2 r:2 | c3:2 r:2 g2:2 r:2 c3:2 r:2 e2:2 r:2 | f2:2 r:2 c3:2 r:2 f2:2 r:2 c3:2 r:2 | g2:2 r:2 d3:2 r:2 a2:2 r:2 e2:2 r:2
+bass  a2:2 r:2 e2:2 r:2 a2:2 r:2 e2:2 r:2 | g2:2 r:2 d3:2 r:2 c3:2 r:2 g2:2 r:2 | f2:2 r:2 c3:2 r:2 a2:2 r:2 e2:2 r:2 | e2:2 r:2 b2:2 r:2 a2:2 e2:2 a2:2 r:2
+noise r:2 c7:1 r:1 r:2 c7:1 r:1 r:2 c7:1 r:1 r:2 c7:1 r:1 | r:2 c7:1 r:1 r:2 c7:1 r:1 r:2 c7:1 r:1 r:2 c7:1 r:1

@@ -1,0 +1,16 @@
+Welcome to Reynard OS
+
+You are running a small operating system that was written from an
+empty folder: boot sector, kernel, drivers, fonts, pictures, sounds
+and games. Nothing here came from another system.
+
+Things to try
+  F1 to F11     open the apps on the shelf, left to right
+  Alt+Tab       move between windows
+  Alt+F4        close a window
+  Windows key   open the fox menu
+  Right-click   change the wallpaper
+
+Files are stored on the same disk image you booted from, so anything
+you save will still be here after a restart. Edit this text, press
+Ctrl+S, restart, and look again.
